@@ -1,6 +1,8 @@
-# ITServant.github.io
+Interactive engineering architecture showcase at [**itservant.github.io**](https://itservant.github.io), bridging to [**andrej.sluga.me**](https://andrej.sluga.me).
 
-Canonical GitHub Pages storefront bridging to [andrej.sluga.me](https://andrej.sluga.me).
+* **Live showcase:** [itservant.github.io](https://itservant.github.io)
+* **Primary platform:** [andrej.sluga.me](https://andrej.sluga.me)
+* **GitHub profile:** [github.com/ITServant](https://github.com/ITServant)
 
 ---
 
