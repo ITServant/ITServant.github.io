@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="brandGrad" x1="64" y1="44" x2="448" y2="468" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="obsidianCore" x1="96" y1="56" x2="416" y2="456" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0B0F19"/>
+    </linearGradient>
+    <linearGradient id="glassSheen" x1="84" y1="36" x2="360" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="sStroke" x1="148" y1="136" x2="364" y2="376" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Architectural Shield with Obsidian Core (crisp on both Light and Dark themes) -->
+  <path d="M256 34 L428 102 L428 278 C428 368 354 434 256 478 C158 434 84 368 84 278 L84 102 Z"
+        fill="url(#obsidianCore)" stroke="url(#brandGrad)" stroke-width="20" stroke-linejoin="round"/>
+
+  <!-- Subtle Top-Left Glass Specular Highlight -->
+  <path d="M256 44 L418 108 L418 220 C330 200 190 230 94 270 L94 108 Z"
+        fill="url(#glassSheen)"/>
+
+  <!-- Inner Precision Hairline -->
+  <path d="M256 68 L396 123 L396 274 C396 348 335 403 256 440 C177 403 116 348 116 274 L116 123 Z"
+        stroke="url(#brandGrad)" stroke-opacity="0.30" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- 45-Degree Chamfered Architectural Circuit "S" -->
+  <path d="M324 156 H204 L172 188 V226 L202 256 H310 L340 286 V324 L308 356 H188"
+        stroke="url(#sStroke)" stroke-width="34" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10"/>
+
+  <!-- Precision Hollow-Core PCB Terminal Nodes -->
+  <circle cx="338" cy="156" r="16" fill="#0B0F19" stroke="#10B981" stroke-width="8"/>
+  <circle cx="174" cy="356" r="16" fill="#0B0F19" stroke="#6366F1" stroke-width="8"/>
+</svg>

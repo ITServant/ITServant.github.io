@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Andrej Sluga · ITServant — Consider IT served.</title>
+  <meta name="description" content="Business logic built into working software. Operational systems, ERP and API bridges, and self-hosted EU infrastructure." />
+  <link rel="canonical" href="https://andrej.sluga.me/" />
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="icon" href="./assets/logo-s.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <meta property="og:title" content="Andrej Sluga · ITServant" />
+  <meta property="og:description" content="Operational business software, ERP integrations, and self-hosted EU infrastructure. Consider IT served." />
+  <meta property="og:url" content="https://andrej.sluga.me/" />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg: #0B0F19;
+      --surface: rgba(17, 24, 39, 0.78);
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --emerald: #10B981;
+      --cyan: #06B6D4;
+      --indigo: #6366F1;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 18% 22%, rgba(16, 185, 129, 0.14), transparent 45%),
+        radial-gradient(circle at 82% 78%, rgba(99, 102, 241, 0.16), transparent 48%);
+      color: var(--text);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .card {
+      position: relative;
+      width: 100%;
+      max-width: 640px;
+      padding: 40px 36px;
+      border-radius: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .brand-row img {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    h1 {
+      font-size: clamp(1.65rem, 3.6vw, 2.25rem);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      margin-bottom: 14px;
+    }
+
+    p.lead {
+      color: #CBD5E1;
+      font-size: 1rem;
+      margin-bottom: 28px;
+    }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+
+    .pillar {
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+    }
+
+    .pillar strong {
+      display: block;
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+    }
+
+    .pillar span {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #F8FAFC;
+      text-decoration: none;
+      background: linear-gradient(#0D1424, #0D1424) padding-box,
+                  linear-gradient(120deg, var(--emerald), var(--cyan), var(--indigo)) border-box;
+      border: 2px solid transparent;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 0 24px rgba(6, 182, 212, 0.25);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: #CBD5E1;
+      text-decoration: none;
+      background: rgba(30, 41, 59, 0.55);
+      border: 1px solid var(--border);
+      transition: border-color 0.18s ease, color 0.18s ease;
+    }
+
+    .btn-secondary:hover {
+      color: #FFFFFF;
+      border-color: rgba(148, 163, 184, 0.35);
+    }
+
+    footer {
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    footer em {
+      color: #34D399;
+      font-style: normal;
+    }
+
+    @media (max-width: 520px) {
+      .card { padding: 28px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="brand-row">
+      <img src="./assets/logo-s.svg" alt="ITServant emblem" />
+      <div>
+        <div class="brand-title">Andrej Sluga · ITServant</div>
+        <div class="brand-sub">Ljubljana, Slovenia · ECO-VIVO d.o.o.</div>
+      </div>
+    </div>
+
+    <h1>Business logic built into working software.</h1>
+    <p class="lead">
+      Operational web platforms, ERP and API bridges, and self-hosted EU infrastructure — engineered from commercial reality to production delivery.
+    </p>
+
+    <div class="pillars">
+      <div class="pillar">
+        <strong>Operational systems</strong>
+        <span>Next.js 16, Strapi v5, PostgreSQL 16</span>
+      </div>
+      <div class="pillar">
+        <strong>ERP and API bridges</strong>
+        <span>Idempotent queues, webhooks, live sync</span>
+      </div>
+      <div class="pillar">
+        <strong>Owned infrastructure</strong>
+        <span>Proxmox, OPNsense, WireGuard, Docker</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <a class="btn-primary" href="https://andrej.sluga.me">Open andrej.sluga.me &rarr;</a>
+      <a class="btn-secondary" href="https://github.com/ITServant">GitHub profile</a>
+    </div>
+
+    <footer>
+      <span>Developed by ITServant | Engineered. Deployed. Served.</span>
+      <em>Consider IT served.</em>
+    </footer>
+  </main>
+</body>
+</html>
